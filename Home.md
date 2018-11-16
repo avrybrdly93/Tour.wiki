@@ -1,14 +1,13 @@
-Welcome to the Tour wiki!
-
-Tour
-This is the practice branch. This is where all of the practice code belongs.
+# Tour
+### This is the wiki. It provides the team with extra information about the branches, file structure, development process, app goals, libraries to be used, and much more!
 
 In this branch, each group member has their own folder that is to be used for creating code for the project.
 
 Inside of each group members directory will be the same file structure as in the master. For example, Charles' directory will look like this:
-`
-├── Charles | 
-| ├── css 
+```
+├── Charles
+| ├── assets
+| | ├── css 
 | | | └── style.css
 | | | └── Possibly other CSS files for organization
 | | ├── img
@@ -17,9 +16,7 @@ Inside of each group members directory will be the same file structure as in the
 | | └── main.js
 | | └── Possibly other CSS files for organization
 | └── index.html
-`
-
-
+```
 Before Charles begins editing his files, it is crucial that he pulls from the master into the practice file. After doing this. (fill in more later)
 
 Once code has been created and is functioning as intended, send a pull request to the master. One other group member must be there to review the code before it is merged with the master. Make sure not to push all files to the master, just the necessary files.
@@ -28,7 +25,7 @@ The idea is to have a lot of small commits in the practice branch, and maybe eve
 
 Remember: the goal is to become comfortable with the Github flow, and to utilize it fully to allow us collaborate as a group more easily.
 
-Our Goals:
+# Our Goals:
 -complete this app successfully!!!
 
 Neccessities to be developed
