@@ -1,5 +1,4 @@
-# Tour
-### This is the wiki. It provides the team with extra information about the branches, file structure, development process, app goals, libraries to be used, and much more!
+### This is the wiki. This page provides the team with extra information about the branches and file structure.
 
 We are using two branches: master, and practice.  
 ### Master
