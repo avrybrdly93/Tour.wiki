@@ -24,3 +24,5 @@ This is a library that allows us to easily use google maps API
 * Uber/Lyft  API
 * Refuge API
 * Possibly more
+
+http://api.eventful.com/json/events/search?keywords=Drake&location=Atlanta&date=today&app_key=SGgPCPhjx34hgXV2
